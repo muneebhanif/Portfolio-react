@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+.about-section {
+  padding: 2rem 1rem;
+  font-family: 'Inter', sans-serif;
+  background-color: #fff;
+}
+
+.about-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about-text {
+  width: 100%;
+  color: #1a1a1a;
+}
+
+.about-paragraph {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 100%;
+  height: 60dvh;
+  border-radius: 8px;
+  /* object-fit: cover; */
+}
+
+/* Tablet styles (min-width: 768px) */
+@media (min-width: 768px) {
+  .about-section {
+    padding: 3rem 2rem;
+  }
+  
+  .about-title {
+    font-size: 2.5rem;
+    text-align: left;
+  }
+  
+  .about-paragraph {
+    font-size: 1.1rem;
+  }
+  
+  .about-image img {
+    max-height: 495px;
+  }
+}
+
+/* Desktop styles (min-width: 1024px) */
+@media (min-width: 1024px) {
+  .about-content {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 4rem;
+  }
+  
+  .about-text {
+    width: 55%;
+  }
+  
+  .about-image {
+    width: 45%;
+  }
+  
+  .about-paragraph {
+    font-size: 1.2rem;
+  }
+}
+
+/* Large desktop (min-width: 1280px) */
+@media (min-width: 1280px) {
+  .about-section {
+    padding: 4rem 3rem;
+  }
+  
+  .about-title {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+  }
+  
+  .about-paragraph {
+    font-size: 1.7rem;
+  }
+}
+
+/* Line breaks - show/hide based on screen size */
+.line-break {
+  display: block;
+  height: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .line-break {
+    display: none;
+  }
+}
