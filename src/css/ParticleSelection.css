@@ -54,7 +54,9 @@
   transition: all 0.3s ease;
   border: 2px solid rgb(0, 0, 0);
 }
-
+.particles-content p{
+    color: black;
+}
 
 
 .btn-outline {
