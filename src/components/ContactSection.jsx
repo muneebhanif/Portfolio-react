@@ -9,8 +9,8 @@ const ContactSection = () => {
       id: 1,
       name: 'LinkedIn',
       icon: Linkedin,
-      handle: '@yourhandle',
-      url: 'https://linkedin.com/in/yourprofile',
+      handle: '@MuneebHanifDev',
+      url: 'https://www.linkedin.com/in/muneeb-hanif-dev/',
       color: 'from-blue-500 to-blue-700',
       bgColor: 'bg-blue-500',
       description: 'Let\'s connect professionally'
@@ -19,8 +19,8 @@ const ContactSection = () => {
       id: 2,
       name: 'GitHub',
       icon: Github,
-      handle: '@yourusername',
-      url: 'https://github.com/yourusername',
+      handle: '@MuneebHanif',
+      url: 'https://github.com/muneebhanif',
       color: 'from-gray-600 to-gray-800',
       bgColor: 'bg-gray-700',
       description: 'Check out my code'
@@ -29,8 +29,8 @@ const ContactSection = () => {
       id: 3,
       name: 'Email',
       icon: Mail,
-      handle: 'your.email@domain.com',
-      url: 'mailto:your.email@domain.com',
+      handle: 'muneebhanif519@gmail.com',
+      url: 'mailto:muneebhanif519@gmail.com',
       color: 'from-red-500 to-red-700',
       bgColor: 'bg-red-500',
       description: 'Send me a message'
