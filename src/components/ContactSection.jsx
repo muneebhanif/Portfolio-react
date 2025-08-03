@@ -127,8 +127,8 @@ const ContactSection = () => {
         {/* Header */}
         <div className="text-center mb-20">
           <div className="inline-block">
-            <h2 className="text-6xl font-bold text-black mb-6 relative">
-              Contact Me At
+            <h2 className="!text-4xl font-bold text-black mb-6 relative">
+              Contact 
               <div className="absolute -bottom-3 left-0 w-full h-1.5 bg-gradient-to-r from-blue-500 via-red-500 to-gray-700 rounded-full"></div>
             </h2>
           </div>
