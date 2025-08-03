@@ -44,7 +44,7 @@ function App() {
       ]}
     />
 
-    <NavbarButton href="/contact" variant="primary">
+    <NavbarButton href="#contact" variant="primary">
       Let’s Talk
     </NavbarButton>
   </NavBody>

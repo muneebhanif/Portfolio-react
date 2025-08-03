@@ -118,7 +118,7 @@ export const MobileNav = ({ children, className, visible }) => {
      className={cn(
   "relative z-50 mx-auto flex w-full max-w-[calc(100vw-2rem)] flex-col items-center justify-between px-0 py-2",
   "lg:hidden",
-  visible ? "bg-white/90 text-white" : "bg-black text-white", // text white when menu is open
+  visible ? "bg-white/90 text-white" : "bg-white text-white", // text white when menu is open
   className
 )}
 
@@ -159,9 +159,9 @@ export const MobileNavMenu = ({ children, className, isOpen, onClose }) => {
 
 export const MobileNavToggle = ({ isOpen, onClick }) => {
   return isOpen ? (
-    <IconX className="text-black dark:text-white" onClick={onClick} />
+    <IconX className="text-black dark:text-black" onClick={onClick} />
   ) : (
-    <IconMenu2 className="text-black dark:text-white" onClick={onClick} />
+    <IconMenu2 className="text-black dark:text-black" onClick={onClick} />
   );
 };
 

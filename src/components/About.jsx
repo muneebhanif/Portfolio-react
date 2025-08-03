@@ -1,6 +1,6 @@
 import React from 'react';
 import '../css/About.css';
-import aboutImage from '../img/smooth.png';
+import aboutImage from '../img/3d.png';
 
 const About = () => {
   return (
