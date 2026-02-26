@@ -64,15 +64,7 @@ const Footer = () => {
               <div className="space-y-4">
                 <h3 className="text-xl font-bold mb-4">Connect</h3>
                 <div className="flex space-x-4">
-                  <motion.a
-                    href="https://www.linkedin.com/in/muneeb-hanif-dev/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    whileHover={{ y: -5 }}
-                    className="p-3 bg-black text-white rounded-full"
-                  >
-                    <FiLinkedin size={20} />
-                  </motion.a>
+                
                   <motion.a
                     href="https://github.com/muneebhanif"
                     target="_blank"
