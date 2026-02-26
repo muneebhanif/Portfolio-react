@@ -6,16 +6,6 @@ const ContactSection = () => {
 
   const contactMethods = [
     {
-      id: 1,
-      name: 'LinkedIn',
-      icon: Linkedin,
-      handle: '@MuneebHanifDev',
-      url: 'https://www.linkedin.com/in/muneeb-hanif-dev/',
-      color: 'from-blue-500 to-blue-700',
-      bgColor: 'bg-blue-500',
-      description: 'Let\'s connect professionally'
-    },
-    {
       id: 2,
       name: 'GitHub',
       icon: Github,
